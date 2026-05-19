@@ -14,7 +14,7 @@ public class Rechner
     public static void main(String[] args)
     {
         // Einrichtung
-        int a, b, result = 0;
+        double a, b, result = 0;
         String op;
         JConsole console = new JConsole();
         
@@ -27,8 +27,8 @@ public class Rechner
                 op = console.readString("Welche Operation soll durchgeführt werden (+,-)?: ");
             } while(!op.equals("+") && !op.equals("-"));
             
-            a = console.readInt("Erste Ganzzahl: ");
-            b = console.readInt("Zweite Ganzzahl: ");
+            a = console.readDouble("Erste Ganzzahl: ");
+            b = console.readDouble("Zweite Ganzzahl: ");
             
             // Verarbeitung
             if (op.equals("+")) {
